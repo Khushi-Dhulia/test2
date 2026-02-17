@@ -2,6 +2,6 @@ import Image from "next/image";
 
 export default function Home() {
   return (
-    <div>Hello worls</div>
+    <div>Hello worlds</div>
     );
 }
